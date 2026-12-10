@@ -23,7 +23,7 @@ This is a partial edition of Volume I.
 
 ## How it was made
 
-The text was transcribed from the scan of the 1906 volume by AI (OpenAI's ChatGPT), in installments of about ten
+The text was transcribed from the scan of the 1906 volume by AI (OpenAI's ChatGPT, before 24 October 2026, at reasoning effort ultra), in installments of about ten
 pages. Each installment was checked against the scan by AI, with OCR used only to locate text.
 
 ## Checks
