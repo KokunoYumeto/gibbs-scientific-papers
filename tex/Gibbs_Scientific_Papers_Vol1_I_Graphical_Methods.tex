@@ -109,18 +109,19 @@ If all the dimensions of a circuit are infinitely small, the ratio of the includ
 
 \begin{figure}[h]
 \centering
-\begin{tikzpicture}[scale=.86, line cap=round]
-  \clip (-.5,-1.15) rectangle (6.3,3.8);
-  \foreach \i in {-1,...,8}{\draw[thin] (\i*.55,-1.1) -- ++(1.55,4.8);}
-  \foreach \j in {-1,...,5}{\draw[thin] (-.25,\j*.55) -- ++(6.0,.72);}
-  \draw[very thick] (.7,.15) -- (2.35,2.45) -- (4.12,2.03) -- (4.82,.6) -- (1.62,-.25) -- cycle;
-  \node at (.62,.12) [left] {$A$};
-  \node at (2.35,2.45) [above] {$B$};
-  \node at (4.12,2.03) [right] {$C$};
-  \node at (4.82,.6) [right] {$D$};
-  \node at (1.62,-.25) [below] {$E$};
-  \node at (.95,3.15) {$v_1$}; \node at (1.35,3.38) {$v_2$}; \node at (1.75,3.58) {$v_3$};
-  \node at (5.75,.25) {$p_1$}; \node at (5.75,.78) {$p_2$}; \node at (5.75,1.31) {$p_3$};
+\begin{tikzpicture}[x=.012cm,y=-.012cm,line cap=round,font=\small]
+\foreach \x/\y/\a/\b in {135/502/353/60,171/480/380/43,202/455/405/40,228/445/434/34,250/448/454/38,268/448/472/43,288/449/491/55,310/449/510/58,331/450/529/65,351/451/546/76,371/451/564/80}
+  \draw[thin] (\x,\y)--(\a,\b);
+\foreach \x/\y/\a/\b in {86/420/504/357,125/386/549/317,150/348/592/279,174/313/567/251,188/277/573/218,201/242/598/182,218/209/581/152,233/177/586/119,251/143/591/87}
+  \draw[thin] (\x,\y)--(\a,\b);
+\draw (271,233) .. controls (315,221) and (383,160) .. (395,111) -- (517,81) -- (537,176) -- (273,411) .. controls (289,348) and (292,285) .. cycle;
+\draw[very thick] (291.36,228.34)--(340.3,220.95)--(357.25,187.13)--(381.71,183.29)--(398.36,149.83)--(419.98,146.28)--(437.07,112.35)--(510.9,100.19)--(493.4,134.21)--(517.81,130.2)--(499.85,164.74)--(475.76,168.53)--(457.94,203.17)--(433.89,206.8)--(397.61,277.72)--(349.98,285.24)--(332.74,319.47)--(312.37,322.65)--(294.58,358.4)--(269.35,362.51)--(304.48,292.42)--(279.61,296.34)--(297.26,260.26)--(274.42,263.76)--cycle;
+\node[above left] at (271,239) {$A$};\node[above,inner sep=.6pt,fill=white] at (388,110) {$B$};
+\node[above,inner sep=.6pt,fill=white] at (517,83) {$C$};\node[right] at (537,175) {$D$};\node[below left] at (263,406) {$E$};
+\foreach \i/\x/\y/\a/\b in {1/135/502/353/60,2/171/480/377/26,3/202/455/412/34}{
+ \node[below] at (\x,\y) {$v_\i$};\node[above] at (\a,\b) {$v_\i$};}
+\foreach \i/\x/\y/\a/\b in {1/86/420/504/357,2/125/386/549/317,3/150/348/592/279}{
+ \node[left] at (\x,\y) {$p_\i$};\node[right] at (\a,\b) {$p_\i$};}
 \end{tikzpicture}
 \figlabel{Fig. 1.}
 \end{figure}
@@ -194,17 +195,16 @@ As the general equations (1), (2), (3) are not altered by interchanging $v,-p$ a
 
 \begin{figure}[h]
 \centering
-\begin{tikzpicture}[scale=1.0, line cap=round]
-\draw[-{Latex[length=2mm]}] (0,0) -- (0,3.0) node[above] {$t$};
-\draw[-{Latex[length=2mm]}] (-.1,0) -- (4.2,0) node[right] {$\eta$};
-\node[below left] at (0,0) {$O$};
-\draw[thick] (.55,.28) to[out=18,in=190] (2.35,1.1) to[out=12,in=-112] (3.05,2.55) node[above] {$A$};
-\draw[thick] (.45,.08) to[out=12,in=195] (2.75,.75) node[right] {$N$} to[out=15,in=-100] (3.75,2.2) node[right] {$B$};
-\draw[thin] (.55,.28) -- (.55,0) node[below] {$C$};
-\draw[thin] (3.75,2.2) -- (3.75,0);
-\draw[thin] (.55,.28) -- (.45,.08) node[left] {$D$};
-\draw[thick] (1.0,.62) node[above left] {$M$} -- (2.75,.75);
-\figlabel{Fig. 2.}
+\begin{tikzpicture}[line cap=round,line join=round,scale=.905,font=\small]
+\draw (-.74,0)--(3.42,0) node[below] {$\eta$};
+\draw (0,0) node[below] {$O$}--(0,2.72) node[above] {$t$};
+\draw (-.60,.39) node[left,yshift=3pt] {$D$} .. controls (.15,.58) and (.67,.89) .. (1.13,1.15) node[above left] {$M$}
+ .. controls (1.79,1.63) and (2.20,2.12) .. (2.51,2.72) node[above] {$A$}
+ .. controls (2.74,2.49) and (3.15,2.33) .. (3.41,2.25) node[right] {$B$}
+ .. controls (3.25,2.02) and (3.07,1.79) .. (2.92,1.64) node[below right] {$N$}
+ .. controls (1.94,.76) and (.60,.29) .. (-.60,.23) node[left,yshift=-2pt] {$C$};
+\draw (1.13,1.15) .. controls (1.72,1.20) and (2.52,1.42) .. (2.92,1.64);
+\node at ($(current bounding box.south)+(0,-0.36)$) {\small Fig. 2.};
 \end{tikzpicture}
 \end{figure}
 
@@ -214,19 +214,12 @@ It is worthy of notice that the simplest form of a perfect thermodynamic engine,
 
 \begin{figure}[h]
 \centering
-\begin{tikzpicture}[scale=1.0, line cap=round]
-\draw[-{Latex[length=2mm]}] (0,0) -- (0,3.0) node[above] {$t$};
-\draw[-{Latex[length=2mm]}] (-.1,0) -- (4.3,0) node[right] {$\eta$};
-\node[below left] at (0,0) {$O$};
-\draw[thick] (1.75,.2) rectangle (3.0,2.35);
-\draw[thin] (1.75,1.25) -- (3.0,1.25);
-\node[above] at (1.75,2.35) {$A$};
-\node[above] at (3.0,2.35) {$B$};
-\node[right] at (3.0,1.25) {$C$};
-\node[left] at (1.75,1.25) {$D$};
-\node[below] at (1.75,.2) {$E$};
-\node[below] at (3.0,.2) {$F$};
-\figlabel{Fig. 3.}
+\begin{tikzpicture}[line cap=round,line join=round,scale=.905,font=\small]
+\draw (0,0) node[below] {$O$}--(0,2.8) node[above] {$t$};
+\draw (-.15,0)--(4.10,0) node[right] {$\eta$};
+\draw (1.78,0) node[below] {$E$}--(1.78,2.57) node[above] {$A$}--(2.88,2.57) node[above] {$B$}--(2.88,0) node[below] {$F$};
+\draw (1.78,1.8) node[left] {$D$}--(2.88,1.8) node[right] {$C$};
+\node at ($(current bounding box.south)+(0,-0.36)$) {\small Fig. 3.};
 \end{tikzpicture}
 \end{figure}
 
@@ -237,32 +230,14 @@ The included area $ABCD$ represents the work done, and the areas $ABba$ and $CDd
 
 
 \begin{center}
-\begin{tikzpicture}[scale=1.02, line cap=round]
-\draw[-{Latex[length=2mm]}] (0,0) -- (0,2.75) node[above] {$t$};
-\draw[-{Latex[length=2mm]}] (-.05,0) -- (4.2,0) node[right] {$\eta$};
-\node[below left] at (0,0) {$O$};
-\coordinate (d) at (.95,0);
-\coordinate (a) at (1.55,0);
-\coordinate (c) at (2.85,0);
-\coordinate (b) at (3.45,0);
-\coordinate (D) at (.95,1.35);
-\coordinate (A) at (1.55,2.45);
-\coordinate (C) at (2.85,1.35);
-\coordinate (B) at (3.45,2.45);
-\draw[thin] (d) -- (D);
-\draw[thin] (a) -- (A);
-\draw[thin] (c) -- (C);
-\draw[thin] (b) -- (B);
-\draw[thick] (D) -- (A) -- (B) -- (C) -- cycle;
-\node[left] at (D) {$D$};
-\node[above] at (A) {$A$};
-\node[above] at (B) {$B$};
-\node[right] at (C) {$C$};
-\node[below] at (d) {$d$};
-\node[below] at (a) {$a$};
-\node[below] at (c) {$c$};
-\node[below] at (b) {$b$};
-\figlabel{Fig. 4.}
+\begin{tikzpicture}[line cap=round,line join=round,scale=.905,font=\small]
+\draw (0,0) node[below] {$O$}--(0,3.0) node[above] {$t$};
+\draw (-.15,0)--(4.3,0) node[right] {$\eta$};
+\draw (.94,0) node[below] {$d$}--(.94,1.75) node[left] {$D$} .. controls (.94,2.24) and (1.43,2.39) .. (1.43,2.78) node[above] {$A$}--(3.36,2.78) node[above] {$B$} .. controls (3.36,2.39) and (2.87,2.24) .. (2.87,1.75) node[right] {$C$}--(2.87,0) node[below] {$c$};
+\draw (.94,1.75)--(2.87,1.75);
+\draw (1.43,2.78)--(1.43,0) node[below] {$a$};
+\draw (3.36,2.78)--(3.36,0) node[below] {$b$};
+\node at ($(current bounding box.south)+(0,-0.36)$) {\small Fig. 4.};
 \end{tikzpicture}
 \end{center}
 
@@ -382,20 +357,19 @@ In the entropy-temperature diagram the relations of $t,e$ and $\eta$ are distinc
 
 
 \begin{center}
-\begin{tikzpicture}[scale=1.0, line cap=round]
-\draw[-{Latex[length=2mm]}] (0,0) -- (0,3.2) node[above] {$t$};
-\draw[-{Latex[length=2mm]}] (-.05,0) -- (4.2,0) node[right] {$\eta$};
-\node[below left] at (0,0) {$O$};
-\draw[thick] (.45,.65) node[left] {$A$} to[out=50,in=225] (1.55,1.55) node[left] {$M$} to[out=48,in=225] (2.25,2.35) node[left] {$N$} to[out=50,in=235] (2.75,3.0) node[above] {$B$};
-\draw[thin] (1.55,0) node[below] {$m$} -- (1.55,1.55);
-\draw[thin] (2.25,0) node[below] {$n$} -- (2.25,2.35);
-\draw[thin] (1.55,1.55) -- (2.25,2.35);
-\draw[thin] (1.05,1.0) node[left] {$E_1$} -- (2.65,.55) node[right] {$E_1$};
-\draw[thin] (.78,1.28) node[left] {$E_2$} -- (2.92,.85) node[right] {$E_2$};
-\draw[thin] (1.22,1.85) node[left] {$E_3$} -- (3.15,1.35) node[right] {$E_3$};
-\draw[thin] (1.72,2.35) -- (3.35,1.83);
-\draw[thin] (2.2,2.83) -- (3.55,2.28);
-\figlabel{Fig. 5.}
+\begin{tikzpicture}[line cap=round,line join=round,scale=.905,font=\small]
+\draw (-.48,0)--(3.75,0) node[right] {$\eta$};
+\draw (0,0) node[below] {$O$}--(0,4.14) node[above] {$t$};
+\draw (.65,1.67) node[below left] {$A$} .. controls (1.31,2.45) and (2.1,3.22) .. (2.53,4.13) node[above] {$B$}
+ coordinate[pos=.38] (M) coordinate[pos=.88] (N);
+\path (.65,1.67) .. controls (1.31,2.45) and (2.1,3.22) .. (2.53,4.13)
+ coordinate[pos=0] (e1) coordinate[pos=.14] (e2) coordinate[pos=.28] (e3) coordinate[pos=.42] (e4)
+ coordinate[pos=.58] (e5) coordinate[pos=.73] (e6) coordinate[pos=.90] (e7);
+\draw (M) node[above left,inner sep=1pt,xshift=2pt,yshift=3pt] {$M$}--(M|-0,0) node[below] {$m$};
+\draw (N) node[above left] {$N$}--(N|-0,0) node[below] {$n$};
+\foreach \i in {1,2,3} \draw (e\i) node[above left,inner sep=.6pt] {\small $E_{\i}$}--++(.75,-.80) node[right,inner sep=.5pt] {\scriptsize $E_{\i}$};
+\foreach \i in {4,5,6,7} \draw (e\i)--++(.77,-.80);
+\node at ($(current bounding box.south)+(0,-0.36)$) {\small Fig. 5.};
 \end{tikzpicture}
 \end{center}
 
@@ -440,23 +414,16 @@ The general character of all these diagrams, which may be derived from one anoth
 
 
 \begin{center}
-\begin{tikzpicture}[scale=1.05, line cap=round]
-\draw[thick] (0,0) -- (4.2,0) node[right] {$p$};
-\node[left] at (0,0) {$p'$};
-\draw[thick] (3.0,-1.7) -- (3.0,2.2) node[above] {$v$};
-\node[below] at (3.0,-1.7) {$v'$};
-\coordinate (A) at (3,0);
-\coordinate (D) at (1.65,0);
-\coordinate (C) at (1.65,.72);
-\coordinate (B) at (1.65,1.35);
-\draw[thick] (.8,2.1) node[above] {$\eta$} -- (3.85,-1.55) node[below] {$\eta'$};
-\draw[thick] (.65,1.5) node[left] {$t$} -- (3.95,-.95) node[below] {$t'$};
-\draw[thick] (1.65,-1.55) -- (1.65,1.95);
-\draw[fill=black] (A) circle (1pt) node[below right] {$A$};
-\node[left] at (D) {$D$};
-\node[left] at (C) {$C$};
-\node[left] at (B) {$B$};
-\figlabel{Fig. 6.}
+\begin{tikzpicture}[line cap=round,line join=round,scale=.905,font=\small]
+\draw (-.65,0) node[left] {$p'$}--(3.08,0) node[right] {$p$};
+\draw (0,-1.15)--(0,3.7);
+\draw (1.95,-1.68) node[below] {$v'$}--(1.95,3.7) node[above] {$v$};
+\draw (-.65,3.72) node[above] {$\eta$}--(3.05,-1.57385) node[below] {$\eta'$};
+\draw (-.65,2.60) node[left] {$t$}--(3.05,-1.10) node[right] {$t'$};
+\node[above right] at (1.95,0) {$A$};
+\node[right] at (0,2.79) {$B$};\node[left] at (0,1.95) {$C$};
+\node[above left] at (0,0) {$D$};
+\node at ($(current bounding box.south)+(0,-0.36)$) {\small Fig. 6.};
 \end{tikzpicture}
 \end{center}
 
@@ -512,16 +479,16 @@ The conveniences of the entropy-temperature method will be found to belong in ne
 
 
 \begin{center}
-\begin{tikzpicture}[scale=1.0, line cap=round]
-\draw[thick] (0.2,1.0) node[left] {$A$}
-  to[out=65,in=190] (1.8,2.15) node[above] {$B$}
-  to[out=-15,in=100] (2.75,1.15) node[right] {$C$}
-  to[out=-105,in=-15] (1.0,.15) node[below] {$D$}
-  to[out=165,in=-65] cycle;
-\foreach \x/\ya/\yb in {0.85/0.45/1.58,1.18/0.29/1.83,1.50/0.25/2.02,1.82/0.32/2.08,2.14/0.52/1.83,2.42/0.78/1.48}{
-  \draw[thin] (\x,\ya) -- (\x,\yb);
-}
-\figlabel{Fig. 7.}
+\begin{tikzpicture}[line cap=round,line join=round,scale=.905,font=\small]
+\def\gibbscircuit{(0,1.31) .. controls (.23,2.44) and (1.38,3.18) .. (2.23,3.36) .. controls (2.36,2.53) and (2.62,1.83) .. (3.18,1.18) .. controls (2.44,.50) and (1.61,.14) .. (.83,0) .. controls (.4,.34) and (.16,.75) .. cycle}
+\begin{scope}
+\clip \gibbscircuit;
+\foreach \i in {1,...,6} \draw[thin] (.454*\i,-.12)--(.454*\i,3.6);
+\end{scope}
+\draw \gibbscircuit;
+\node[left] at (0,1.31) {$A$};\node[above] at (2.23,3.36) {$B$};
+\node[right] at (3.18,1.18) {$C$};\node[below] at (.83,0) {$D$};
+\node at ($(current bounding box.south)+(0,-0.36)$) {\small Fig. 7.};
 \end{tikzpicture}
 \end{center}
 
@@ -584,16 +551,11 @@ The value of $\gamma$, in a diagram drawn according to this method, will depend 
 
 \begin{figure}[h]
 \centering
-\begin{tikzpicture}[scale=1.0,line cap=round]
-\draw[-{Latex[length=2mm]}] (0,0)--(0,2.45) node[above] {$\eta$};
-\draw[-{Latex[length=2mm]}] (0,0)--(3.3,0) node[right] {$v$};
-\node[below left] at (0,0) {$O$};
-\draw[thick] (1.45,1.10) rectangle (1.86,1.43);
-\node[left] at (1.45,1.43) {$N_1$};
-\node[right] at (1.86,1.43) {$N_2$};
-\node[right] at (1.86,1.10) {$N_3$};
-\node[left] at (1.45,1.10) {$N_4$};
-\node at ($(current bounding box.south)+(0,-0.28)$) {\small Fig. 8.};
+\begin{tikzpicture}[line cap=round,line join=round,scale=.905,font=\small]
+\draw (0,0) node[below] {$O$}--(0,3.2) node[above] {$\eta$};
+\draw (0,0)--(3.3,0) node[right] {$v$};
+\draw (1.38,1.41) node[below left] {$N_4$}--(1.38,1.82) node[above left] {$N_1$}--(1.91,1.82) node[above right] {$N_2$}--(1.91,1.41) node[below right] {$N_3$}--cycle;
+\node at ($(current bounding box.south)+(0,-0.36)$) {\small Fig. 8.};
 \end{tikzpicture}
 \end{figure}
 
@@ -637,14 +599,11 @@ The first member of this equation denotes the heat necessary to bring the body f
 
 \begin{figure}[h]
 \centering
-\begin{tikzpicture}[scale=1.05,line cap=round]
-\draw[-{Latex[length=2mm]}] (0,0)--(0,2.35) node[above] {$\eta$};
-\draw[-{Latex[length=2mm]}] (0,0)--(3.35,0) node[right] {$v$};
-\node[below left] at (0,0) {$O$};
-\coordinate (S) at (.40,.38);\coordinate (L) at (.18,1.18);\coordinate (V) at (2.85,2.02);
-\draw[thick] (S)--(L)--(V)--cycle;
-\node[left] at (L) {$L$};\node[below left] at (S) {$S$};\node[right] at (V) {$V$};
-\node at ($(current bounding box.south)+(0,-0.28)$) {\small Fig. 9.};
+\begin{tikzpicture}[line cap=round,line join=round,scale=.905,font=\small]
+\draw (0,0) node[below] {$O$}--(0,2.65) node[above] {$\eta$};
+\draw (0,0)--(3.59,0) node[below] {$v$};
+\draw (.17,.88) node[above] {$L$}--(.41,.38) node[right,inner sep=4pt,yshift=-3pt] {$S$}--(3.37,2.32) node[right] {$V$}--cycle;
+\node at ($(current bounding box.south)+(0,-0.36)$) {\small Fig. 9.};
 \end{tikzpicture}
 \end{figure}
 
@@ -660,17 +619,13 @@ A body may have such properties that in one part of the volume-entropy diagram $
 
 \begin{figure}[h]
 \centering
-\begin{tikzpicture}[scale=.95,line cap=round]
-\draw[-{Latex[length=2mm]}] (0,0)--(0,3.0) node[above] {$\eta$};
-\draw[-{Latex[length=2mm]}] (0,0)--(3.8,0) node[right] {$v$};
-\node[below left] at (0,0) {$O$};
-\draw[thick] (2.1,.35) to[out=110,in=-75] (2.25,1.4) to[out=105,in=-85] (2.7,2.85);
-\node[below] at (2.1,.35) {$L$};\node[above] at (2.7,2.85) {$L$};
-\draw[thick] (.75,.8) to[out=-5,in=-90] (1.3,1.0) to[out=90,in=5] (.95,1.62) to[out=185,in=100] (.62,1.22) to[out=-80,in=175] cycle;
-\node[left] at (.62,1.22) {$E$};\node[above] at (.95,1.62) {$F$};\node[right] at (1.3,1.0) {$G$};\node[below left] at (.75,.8) {$H$};
-\draw[thick] (2.85,1.75) to[out=-60,in=-100] (3.22,1.55) to[out=80,in=-20] (3.35,2.28) to[out=165,in=45] (2.92,2.12) to[out=-135,in=120] cycle;
-\node[left] at (2.92,2.12) {$A$};\node[above right] at (3.35,2.28) {$B$};\node[right] at (3.22,1.55) {$C$};\node[below left] at (2.85,1.75) {$D$};
-\node at ($(current bounding box.south)+(0,-0.28)$) {\small Fig. 10.};
+\begin{tikzpicture}[line cap=round,line join=round,scale=.905,font=\small]
+\draw (0,0) node[below] {$O$}--(0,4.5) node[above] {$\eta$};
+\draw (0,0)--(4.5,0) node[below] {$v$};
+\draw (1.29,.62) node[below] {$L$} .. controls (2.06,1.5) and (1.75,2.56) .. (2.65,4.38) node[above] {$L$};
+\draw (.45,1.46) node[below] {$H$} .. controls (.57,1.60) and (.70,1.89) .. (.65,2.17) node[above] {$E$}--(1.04,2.17) node[above] {$F$} .. controls (1.06,1.91) and (1.16,1.78) .. (1.25,1.68) node[right] {$G$} .. controls (.92,1.67) and (.69,1.59) .. cycle;
+\draw (2.84,3.31) node[left] {$A$} .. controls (3.1,3.35) and (3.28,3.45) .. (3.4,3.59) node[above] {$B$} .. controls (3.49,3.38) and (3.52,3.16) .. (3.47,2.98) node[right] {$C$} .. controls (3.24,2.8) and (3.12,2.75) .. (2.89,2.7) node[below left] {$D$} .. controls (2.93,2.91) and (2.91,3.19) .. cycle;
+\node at ($(current bounding box.south)+(0,-0.36)$) {\small Fig. 10.};
 \end{tikzpicture}
 \end{figure}
 
@@ -683,17 +638,13 @@ and the direction of the circuits makes the areas positive in both cases. Now if
 
 \begin{figure}[h]
 \centering
-\begin{tikzpicture}[scale=.95,line cap=round]
-\draw[-{Latex[length=2mm]}] (0,0)--(0,3.0) node[above] {$p$};
-\draw[-{Latex[length=2mm]}] (0,0)--(3.7,0) node[right] {$v$};
-\node[below left] at (0,0) {$O$};
-\draw[thick] (1.2,.35) to[out=100,in=-110] (1.15,1.55) to[out=105,in=-85] (1.65,2.85);
-\node[below] at (1.2,.35) {$L$};\node[above] at (1.65,2.85) {$L$};
-\draw[thick] (2.15,1.92) to[out=-60,in=-100] (2.55,1.70) to[out=80,in=-10] (2.65,2.35) to[out=165,in=45] (2.22,2.18) to[out=-135,in=120] cycle;
-\node[left] at (2.22,2.18) {$A$};\node[above right] at (2.65,2.35) {$B$};\node[right] at (2.55,1.70) {$C$};\node[below left] at (2.15,1.92) {$D$};
-\draw[thick] (1.90,.88) to[out=60,in=125] (2.40,1.08) to[out=-55,in=15] (2.65,.55) to[out=165,in=-90] (2.15,.63) to[out=95,in=-120] cycle;
-\node[left] at (1.90,.88) {$F$};\node[above right] at (2.40,1.08) {$E$};\node[right] at (2.65,.55) {$H$};\node[below left] at (2.15,.63) {$G$};
-\node at ($(current bounding box.south)+(0,-0.28)$) {\small Fig. 11.};
+\begin{tikzpicture}[line cap=round,line join=round,scale=.905,font=\small]
+\draw (0,0) node[below] {$O$}--(0,4.56) node[above] {$p$};
+\draw (0,0)--(3.65,0) node[below] {$v$};
+\draw (1.03,.51) node[below] {$L$} .. controls (-.02,1.92) and (.08,3.3) .. (1.03,4.39) node[above] {$L$};
+\draw (1.56,3.05) node[above left] {$A$}--(1.94,3.23) node[above] {$B$} .. controls (1.98,2.9) and (1.88,2.61) .. (1.75,2.38) node[right] {$C$}--(1.3,2.38) node[left] {$D$}--cycle;
+\draw (1.13,1.31) node[left] {$G$} .. controls (1.25,1.43) and (1.31,1.56) .. (1.31,1.74) node[left] {$F$}--(1.63,1.78) node[right] {$E$} .. controls (1.45,1.52) and (1.57,1.14) .. (1.69,.94) node[below right] {$H$} .. controls (1.55,1.12) and (1.34,1.23) .. cycle;
+\node at ($(current bounding box.south)+(0,-0.36)$) {\small Fig. 11.};
 \end{tikzpicture}
 \end{figure}
 
@@ -703,15 +654,13 @@ It may occur, however, in the volume-entropy diagram, that the same point must r
 
 \begin{figure}[h]
 \centering
-\begin{tikzpicture}[scale=.95,line cap=round]
-\draw[-{Latex[length=2mm]}] (0,0)--(0,2.8) node[above] {$\eta$};
-\draw[-{Latex[length=2mm]}] (0,0)--(3.5,0) node[right] {$v$};
-\node[below left] at (0,0) {$O$};
-\draw[thick] (1.25,0)--(1.25,2.45);
-\node[below] at (1.25,0) {$M$};\node[above] at (1.25,2.45) {$M$};
-\node[rotate=90] at (.82,1.30) {liquid};
-\node[rotate=90] at (1.62,1.30) {liquid, or vapor and liquid};
-\node at ($(current bounding box.south)+(0,-0.28)$) {\small Fig. 12.};
+\begin{tikzpicture}[line cap=round,line join=round,scale=.905,font=\small]
+\draw (0,0) node[below] {$O$}--(0,5.51) node[above] {$\eta$};
+\draw (0,0)--(3.65,0) node[below] {$v$};
+\draw (1.05,0) node[below] {$M$}--(1.24,5.51) node[above] {$M$};
+\node[rotate=88] at (.90,2.78) {liquid};
+\node[rotate=88] at (1.45,2.78) {liquid, or vapor and liquid};
+\node at ($(current bounding box.south)+(0,-0.36)$) {\small Fig. 12.};
 \end{tikzpicture}
 \end{figure}
 
@@ -743,14 +692,37 @@ Let us first examine the case in which $\left(dp/d\eta\right)_v$ is positive and
 
 \begin{figure}[h]
 \centering
-\begin{tikzpicture}[scale=1.0,line cap=round]
-\coordinate (A) at (0,0);\node[above left] at (A) {$A$};
-\draw[thick] (-2.0,.16)--(2.1,-.16);\node[left] at (-2.0,.16) {$\eta$};\node[right] at (2.1,-.16) {$\eta'$};
-\draw[thick] (-1.25,-1.45)--(1.55,1.15);\node[below left] at (-1.25,-1.45) {$t$};\node[above right] at (1.55,1.15) {$t'$};
-\draw[thick] (-.95,1.75)--(.95,-1.75);\node[above] at (-.95,1.75) {$v$};\node[below] at (.95,-1.75) {$v'$};
-\draw[thick] (-.70,-1.85)--(.90,1.85);\node[below] at (-.70,-1.85) {$p'$};\node[above] at (.90,1.85) {$p$};
-\foreach \x/\y/\s in {-1.72/.35/{+},1.72/-.35/{+},-1.45/-1.22/{+},1.45/1.22/{+},-.78/1.48/{-/+},.78/-1.48/{+},-.54/-1.55/{+/-},.70/1.55/{+/-}}{\node at (\x,\y) {\small \s};}
-\node at ($(current bounding box.south)+(0,-0.28)$) {\small Fig. 13.};
+\begin{tikzpicture}[line cap=round,line join=round,scale=.905,font=\small]
+\node at (-.32,.28) {$A$};
+\draw (-0.8,2.2)--(0.8,-2.2);
+\node at (-0.924,2.541) {$v$};
+\node[inner sep=0pt] at (-0.538,2.050) {\scriptsize $+$};
+\node[inner sep=0pt] at (-0.954,2.050) {\scriptsize $-$};
+\node at (0.924,-2.541) {$v'$};
+\node[inner sep=0pt] at (0.954,-2.050) {\scriptsize $+$};
+\node[inner sep=0pt] at (0.538,-2.050) {\scriptsize $-$};
+\draw (0.8,2.2)--(-0.8,-2.2);
+\node at (0.924,2.541) {$p$};
+\node[inner sep=0pt] at (0.538,2.050) {\scriptsize $+$};
+\node[inner sep=0pt] at (0.954,2.050) {\scriptsize $-$};
+\node at (-0.924,-2.541) {$p'$};
+\node[inner sep=0pt] at (-0.954,-2.050) {\scriptsize $+$};
+\node[inner sep=0pt] at (-0.538,-2.050) {\scriptsize $-$};
+\draw (-2.45,-1.26)--(2.45,1.26);
+\node at (-2.830,-1.455) {$t$};
+\node[inner sep=0pt] at (-2.283,-0.968) {\scriptsize $+$};
+\node[inner sep=0pt] at (-2.283,-1.380) {\scriptsize $-$};
+\node at (2.830,1.455) {$t'$};
+\node[inner sep=0pt] at (2.283,1.380) {\scriptsize $+$};
+\node[inner sep=0pt] at (2.283,0.968) {\scriptsize $-$};
+\draw (-2.55,0.2)--(2.55,-0.2);
+\node at (-2.945,0.231) {$\eta$};
+\node[inner sep=0pt] at (-2.377,0.392) {\scriptsize $+$};
+\node[inner sep=0pt] at (-2.377,-0.020) {\scriptsize $-$};
+\node at (2.945,-0.231) {$\eta'$};
+\node[inner sep=0pt] at (2.377,0.020) {\scriptsize $+$};
+\node[inner sep=0pt] at (2.377,-0.392) {\scriptsize $-$};
+\node at ($(current bounding box.south)+(0,-0.36)$) {\small Fig. 13.};
 \end{tikzpicture}
 \end{figure}
 
@@ -760,14 +732,36 @@ In like manner, if $\left(dp/d\eta\right)_v<0$, it may be proved that the lines 
 
 \begin{figure}[h]
 \centering
-\begin{tikzpicture}[scale=1.0,line cap=round]
-\coordinate (A) at (0,0);\node[above left] at (A) {$A$};
-\draw[thick] (-1.9,-.75)--(1.95,.75);\node[left] at (-1.9,-.75) {$\eta$};\node[right] at (1.95,.75) {$\eta'$};
-\draw[thick] (-1.75,.82)--(1.75,-.82);\node[left] at (-1.75,.82) {$t$};\node[right] at (1.75,-.82) {$t'$};
-\draw[thick] (-.80,1.80)--(.80,-1.80);\node[above] at (-.80,1.80) {$p$};\node[below] at (.80,-1.80) {$p'$};
-\draw[thick] (-.20,-1.95)--(.42,1.95);\node[below] at (-.20,-1.95) {$v'$};\node[above] at (.42,1.95) {$v$};
-\foreach \x/\y/\s in {-1.55/-.62/{+},1.55/.62/{+},-1.35/.65/{+/-},1.35/-.65/{+},-.65/1.52/{+/-},.65/-1.52/{+/-},-.05/-1.62/{-/+},.35/1.62/{-/+}}{\node at (\x,\y) {\small \s};}
-\node at ($(current bounding box.south)+(0,-0.28)$) {\small Fig. 14.};
+\begin{tikzpicture}[line cap=round,line join=round,scale=.905,font=\small]
+\draw (0.72,2.3)--(-0.72,-2.3);
+\node at (0.832,2.656) {$v$};
+\node[inner sep=0pt] at (0.879,2.144) {\scriptsize $+$};
+\node[inner sep=0pt] at (0.463,2.144) {\scriptsize $-$};
+\node at (-0.832,-2.656) {$v'$};
+\node[inner sep=0pt] at (-0.463,-2.144) {\scriptsize $+$};
+\node[inner sep=0pt] at (-0.879,-2.144) {\scriptsize $-$};
+\draw (-1.49,2.21)--(1.49,-2.21);
+\node at (-1.721,2.553) {$p$};
+\node[inner sep=0pt] at (-1.597,2.060) {\scriptsize $+$};
+\node[inner sep=0pt] at (-1.181,2.060) {\scriptsize $-$};
+\node at (1.721,-2.553) {$p'$};
+\node[inner sep=0pt] at (1.181,-2.060) {\scriptsize $+$};
+\node[inner sep=0pt] at (1.597,-2.060) {\scriptsize $-$};
+\draw (-2.43,0.88)--(2.43,-0.88);
+\node at (-2.807,1.016) {$t$};
+\node[inner sep=0pt] at (-2.265,1.026) {\scriptsize $+$};
+\node[inner sep=0pt] at (-2.265,0.614) {\scriptsize $-$};
+\node at (2.807,-1.016) {$t'$};
+\node[inner sep=0pt] at (2.265,-0.614) {\scriptsize $+$};
+\node[inner sep=0pt] at (2.265,-1.026) {\scriptsize $-$};
+\draw (-2.49,-0.65)--(2.49,0.65);
+\node at (-2.876,-0.751) {$\eta$};
+\node[inner sep=0pt] at (-2.321,-0.400) {\scriptsize $+$};
+\node[inner sep=0pt] at (-2.321,-0.812) {\scriptsize $-$};
+\node at (2.876,0.751) {$\eta'$};
+\node[inner sep=0pt] at (2.321,0.812) {\scriptsize $+$};
+\node[inner sep=0pt] at (2.321,0.400) {\scriptsize $-$};
+\node at ($(current bounding box.south)+(0,-0.36)$) {\small Fig. 14.};
 \end{tikzpicture}
 \end{figure}
 
