@@ -2,7 +2,7 @@
 
 Both volumes of the collected papers (London: Longmans, Green, and Co., 1906) in one linked book, set in LaTeX.
 
-**[Read the book: PDF, 569 pages](pdf/Gibbs_Scientific_Papers_1906.pdf)**
+**[Read the book: PDF, 570 pages](pdf/Gibbs_Scientific_Papers_1906.pdf)**
 
 ## What is in it
 
@@ -11,7 +11,7 @@ Both volumes of the collected papers (London: Longmans, Green, and Co., 1906) in
 - The editors' preface, the biographical sketch by H. A. Bumstead, the portrait and the diagrams.
 - Links: where Gibbs names a page, an equation, a figure or a numbered paragraph, the number leads there. The page numbers of
   the 1906 edition stand in the margin.
-- An appendix with a list of Gibbs's notation and what the signs are called today, and a list of 59 misprints of the edition
+- An appendix with a list of Gibbs's notation and what the signs are called today, and a list of 62 misprints of the edition
   of 1906. The text keeps them as printed; a letter in the margin leads to the list.
 
 ## How it was made
@@ -28,8 +28,9 @@ The rest was done by AI:
 - To test the reading, errors had been planted in the text beforehand; more than 99 in a hundred of them were found. When
   48 pages taken at random were read again after the corrections, only trifles of type came to light, and these are corrected
   too.
-- Claude Opus 5.6 at effort max also read the displayed formulas for their sense, and calculated the tables of vapor-densities
-  (Volume I) and the example of an orbit (Volume II) again from Gibbs's formulas, as a check on their figures.
+- Claude Opus 5.6 at effort max also read the formulas of both volumes for what they say, the displayed ones twice, and
+  calculated the tables of vapor-densities (Volume I) and the example of an orbit (Volume II) again from Gibbs's formulas, as a
+  check on their figures.
 
 The corrections to the typed text are listed in [data/corrections.tsv](data/corrections.tsv). The tables of numbers were set anew
 from the print; their figures are not in the list.

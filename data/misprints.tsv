@@ -16,11 +16,13 @@ volume	page	place	printed	should be
 1	217	before (470)	with respect to thc variables	with respect to the variables
 1	218	(472), second formula, right side	$\frac{d\Gamma_a}{d\frac{dx}{dx'}}$	$\frac{d\Gamma_a'}{d\frac{dx}{dx'}}$
 1	225	before (493)	in its curvatures- and	in its curvatures and
+1	251	after (547)	$\frac{d^2s}{dv'}$	$\frac{d^2s}{dv'^2}$
 1	251	equation for a surface of discontinuity	$\mu_2^S\,\Delta m_2$	$\mu_2\,\Delta m_2^S$
 1	282	the potentials	we may substitute---$gz$	we may substitute $-gz$
 1	316	entropy and matter in the film	representd	represented
 1	329	(678)	$=\text{etc.}$ at the end	$-\,\text{etc.}$
 1	333	before the condition of equilibrium	$\alpha_{\text{a}}\,\delta\epsilon$	$\alpha_{\text{a}}\,\delta e$
+1	345	note on the total heat	$-\,\Delta e+\Delta W_{\text{P}}$	$-\,\Delta\epsilon+\Delta W_{\text{P}}$
 1	358	(13)	$=0$ at the end	nothing: the sum is $dp$
 1	378	(10), under the logarithm	$15.89\,(\text{D}-1.589)$	$1.589\,(\text{D}-1.589)$. The table is calculated with this number.
 1	380	French quotation	C'est ce qui résult des	C'est ce qui résulte des
@@ -46,6 +48,7 @@ volume	page	place	printed	should be
 2	144	$\log\text{R}_1$, first column	$8.3838110$	$8.3840110$. A slip of the calculation; the four numbers below it are calculated from it.
 2	149	note	Gibbs'chen	Gibbs'schen
 2	150	(b), second bracket	$(\mathfrak{E}_1\mathfrak{E}_3\mathfrak{F}_3)$	$(\mathfrak{E}_2\mathfrak{E}_3\mathfrak{F}_3)$
+2	152	intervals nearly as 5 : 8	II$a$ or II$b$	II$a$ or II$c$; only these two leave out one of the distances $r_1$, $r_3$
 2	191	(20), last term of $\text{H}$	$2\pi k^3\lambda$	$2\pi k^2\lambda$
 2	199	projections of the parallelogram	$\alpha_1\beta_2-\alpha_1\beta_2$	$\alpha_1\beta_2-\beta_1\alpha_2$
 2	200	linear functions, second place	$\dot\xi$, $\eta$, $\dot\zeta$	$\dot\xi$, $\dot\eta$, $\dot\zeta$
