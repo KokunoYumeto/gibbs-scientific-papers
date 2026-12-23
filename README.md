@@ -57,10 +57,10 @@ Typed text: Wikisource, [Volume I](https://en.wikisource.org/wiki/Index:Scientif
 
 ## Rights
 
-Gibbs's papers are in the public domain. The text typed at Wikisource is under the licence
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and this edition, which is built on it, is published under the
-[same licence](LICENSE). The style file (`tex/style.tex`), the notation list and the list of misprints are dedicated to the
-public domain under [CC0 1.0](LICENSE-CC0).
+Gibbs's papers are in the public domain in the European Union and in the United States, and so is the edition of 1906 in the
+United States. A faithful copy of a free text creates no new rights, so the text typed at Wikisource is as free as the print.
+Where we hold rights, in the AI-produced corrections, links, lists and typesetting, they are dedicated to the public domain
+under [CC0 1.0](LICENSE).
 
 ---
 
