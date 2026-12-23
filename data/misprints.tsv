@@ -1,0 +1,60 @@
+volume	page	place	printed	should be
+1	xxiv	biographical sketch	the familar formulæ	the familiar formulæ
+1	47	velocity of propagation	$\frac{d^2\epsilon}{d^2v}$	$\frac{d^2\epsilon}{dv^2}$
+1	80	(59), last term	$\mu'\,\delta m'_x$	$\mu_x'\,\delta m'_x$
+1	87	after (87)	comparision	comparison
+1	89	after (102)	the quanties	the quantities
+1	108	(152)	$+\,\mu_n'm_n''-\psi'$	$-\,\mu_n'm_n''-\psi'$
+1	111	(170), last product	$\ldots(\mu_n''-\mu_n')(m_n''-m_n')$	$\ldots+(\mu_n''-\mu_n')(m_n''-m_n')$
+1	111	(172), second line, last term	$\frac{d\mu_n}{dm_n}\,dm_n$	$\frac{d\mu_1}{dm_n}\,dm_n$
+1	118	the $m$-$\zeta$ surface	may be designated us	may be designated as
+1	133	(207), second derivative	$\frac{dU}{dm^2}$	$\frac{dU}{dm_2}$
+1	148	(242), last term	$M_n\,\delta Dm_n$	$M_n\,\Delta Dm_n$
+1	178	experiments of Playfair and Wanklyn	in the second and fourth experiments there is a considerable difference	in the first and fourth experiments
+1	193	(383)	$-\,pv_{V'}$	$+\,pv_{V'}$
+1	193	(384)	$+\,p_{V'}$	$+\,pv_{V'}$
+1	217	before (470)	with respect to thc variables	with respect to the variables
+1	218	(472), second formula, right side	$\frac{d\Gamma_a}{d\frac{dx}{dx'}}$	$\frac{d\Gamma_a'}{d\frac{dx}{dx'}}$
+1	225	before (493)	in its curvatures- and	in its curvatures and
+1	251	equation for a surface of discontinuity	$\mu_2^S\,\Delta m_2$	$\mu_2\,\Delta m_2^S$
+1	282	the potentials	we may substitute---$gz$	we may substitute $-gz$
+1	316	entropy and matter in the film	representd	represented
+1	329	(678)	$=\text{etc.}$ at the end	$-\,\text{etc.}$
+1	333	before the condition of equilibrium	$\alpha_{\text{a}}\,\delta\epsilon$	$\alpha_{\text{a}}\,\delta e$
+1	358	(13)	$=0$ at the end	nothing: the sum is $dp$
+1	378	(10), under the logarithm	$15.89\,(\text{D}-1.589)$	$1.589\,(\text{D}-1.589)$. The table is calculated with this number.
+1	380	French quotation	C'est ce qui résult des	C'est ce qui résulte des
+1	400	(15)	the densities $2.22$ and $4.98$	about $2.45$ for chlorine and $4.75$ for the protochloride. Their sum, $7.20$, is right, and the table depends on it alone.
+1	401	formula for $\delta$	$\frac{7.2}{\pi}\text{P}_3$	$\frac{7.2}{\pi}\text{P}_2$
+1	421	after [7], equation for the solution	$v\,At\,d\gamma_{\text{D}}$	$v\frac{At}{M_{\text{D}}}\,d\gamma_{\text{D}}$
+1	421	next equation, for the solid	$m_1\,d\mu_{\text{S}}$	$m_{\text{S}}\,d\mu_{\text{S}}$
+1	432	first formula after ``easily integrated''	$\frac{\phi_0}{Xk}$	$\frac{\phi_0}{Xk_0}$
+2	6	(9)	$[(\text{X}-m\Delta\dot x)\ldots\delta\Delta\dot z)]$	$\textstyle\sum[(\text{X}-m\Delta\dot x)\ldots\delta\Delta\dot z]$
+2	7	quotation from Bertrand	l'example; troisème	l'exemple; troisième
+2	12	sum of the differentials	$Y(\ddot y+\ddot y')$	$Y'(\ddot y+\ddot y')$
+2	14	(26)	$\geqq 0$	$\leqq 0$, as in (12)
+2	79	No. 174, $\cos\Phi$ and $\sin\Phi$	$e^{\Xi\Phi}$, $e^{-\Xi\Phi}$	$e^{\Xi.\Phi}$, $e^{-\Xi.\Phi}$
+2	81	No. 180, $\log\Phi$, last term	$cb^{-1}\beta\gamma$	$cb^{-1}\beta\gamma'$
+2	81	No. 181, $\cos\Phi$, $\sin\Phi$ and $\log\Phi$	$\{\alpha\beta'+\beta\alpha'\}$	$\{\alpha\beta'+\beta\gamma'\}$
+2	120	$\mathfrak{R}_3$, last term	$-\,\tau_1^4\mathfrak{E}$	$+\,\tau_1^4\mathfrak{E}$
+2	122	(10), third formula	$p_3=$	$p_3^2=$
+2	127	(34), second formula, numerator	$(s_1-s_2-s_3)$	$(s_1-s_2+s_3)$
+2	135	$\Delta\log A_1$	$-A_3\,\Delta\log\frac{\tau_1}{\tau_3}$	$+A_3\,\Delta\log\frac{\tau_1}{\tau_3}$, as in the example, vol. II, p. 144
+2	136	$\textsc{r}^2$, below the line	$s_2^2$	$s^2$. The example, vol. II, p. 146, is calculated with this.
+2	140	$\Delta q_1$, fourth column	$-.0010434$	$+.0010434$
+2	141	$\alpha'''$ and $\gamma'''$, first column	$.22847$, $.06690$	$.23311$, $.06705$. Slips of the calculation.
+2	144	$\log\text{R}_1$, first column	$8.3838110$	$8.3840110$. A slip of the calculation; the four numbers below it are calculated from it.
+2	149	note	Gibbs'chen	Gibbs'schen
+2	150	(b), second bracket	$(\mathfrak{E}_1\mathfrak{E}_3\mathfrak{F}_3)$	$(\mathfrak{E}_2\mathfrak{E}_3\mathfrak{F}_3)$
+2	191	(20), last term of $\text{H}$	$2\pi k^3\lambda$	$2\pi k^2\lambda$
+2	199	projections of the parallelogram	$\alpha_1\beta_2-\alpha_1\beta_2$	$\alpha_1\beta_2-\beta_1\alpha_2$
+2	200	linear functions, second place	$\dot\xi$, $\eta$, $\dot\zeta$	$\dot\xi$, $\dot\eta$, $\dot\zeta$
+2	205	before (32)	one of equaticns (29)	one of equations (29)
+2	238	end of the paper	will be attained if if	will be attained if
+2	247	title of Newcomb's work	Astrononomical	Astronomical
+2	247	end of the page	On acount of	On account of
+2	249	index of refraction	1,330	1.330
+2	249	publisher of Ketteler's book	Viewig	Vieweg
+2	263	proposition of Clausius	$\int\frac{dQ_w}{dt}=0$	$\int\frac{dQ_w}{t}=0$
+2	268	parents of Newton	their ancestory	their ancestry
+2	273	list of subjects	meteoroides	meteoroids

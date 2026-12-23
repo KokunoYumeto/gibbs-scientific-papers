@@ -1,56 +1,65 @@
-# J. Willard Gibbs, *The Scientific Papers*, Volume I — printed pages 1–134
+# *The Scientific Papers of J. Willard Gibbs* (1906)
 
-The first 134 pages of Volume I (*Thermodynamics*) of *The Scientific Papers of J. Willard Gibbs* (London: Longmans,
-Green, 1906), typeset in LaTeX from the printed text.
+Both volumes of the collected papers (London: Longmans, Green, and Co., 1906) in one linked book, set in LaTeX.
 
-| Paper | Printed pages | PDF | LaTeX |
-| --- | --- | --- | --- |
-| I. Graphical Methods in the Thermodynamics of Fluids (1873) | 1–32 | [PDF](pdf/Gibbs_Scientific_Papers_Vol1_I_Graphical_Methods.pdf) | [LaTeX](tex/Gibbs_Scientific_Papers_Vol1_I_Graphical_Methods.tex) |
-| II. A Method of Geometrical Representation of the Thermodynamic Properties of Substances by Means of Surfaces (1873) | 33–54 | [PDF](pdf/Gibbs_Scientific_Papers_Vol1_II_Geometrical_Representation.pdf) | [LaTeX](tex/Gibbs_Scientific_Papers_Vol1_II_Geometrical_Representation.tex) |
-| III. On the Equilibrium of Heterogeneous Substances (1875–78), first part | 55–134 | [PDF](pdf/Gibbs_Scientific_Papers_Vol1_III_Equilibrium_of_Heterogeneous_Substances_pp055-134.pdf) | [LaTeX](tex/Gibbs_Scientific_Papers_Vol1_III_Equilibrium_of_Heterogeneous_Substances_pp055-134.tex) |
+**[Read the book: PDF, 569 pages](pdf/Gibbs_Scientific_Papers_1906.pdf)**
 
-## Completeness
+## What is in it
 
-This is a partial edition of Volume I.
-
-- Papers I and II are complete.
-- Paper III runs from page 55 to page 353 of the volume. The edition has pages 55–134, up to the section
-  *On the Values of the Potentials when the Quantity of one of the Components is very small*, which begins on page 135.
-- Not yet transcribed: pages 135–353 of Paper III, Papers IV–IX of Volume I, the biographical sketch, and Volume II.
-- The figures are redrawn in LaTeX (TikZ) from the printed figures.
-- The readers do not mark the page breaks of the 1906 volume; their page numbers are not those of the print. Page
-  references in Gibbs's text refer to the 1906 volume.
+- All thirty papers. Volume I: thermodynamics, with *On the Equilibrium of Heterogeneous Substances*. Volume II: dynamics,
+  the *Elements of Vector Analysis*, the determination of orbits, the electromagnetic theory of light, and shorter papers.
+- The editors' preface, the biographical sketch by H. A. Bumstead, the portrait and the diagrams.
+- Links: where Gibbs names a page, an equation, a figure or a numbered paragraph, the number leads there. The page numbers of
+  the 1906 edition stand in the margin.
+- An appendix with a list of Gibbs's notation and what the signs are called today, and a list of 59 misprints of the edition
+  of 1906. The text keeps them as printed; a letter in the margin leads to the list.
 
 ## How it was made
 
-The text was transcribed from the scan of the 1906 volume by AI (OpenAI's ChatGPT, before 24 October 2026, at reasoning effort ultra), in installments of about ten
-pages. Each installment was checked against the scan by AI, with OCR used only to locate text.
+Volunteers of [Wikisource](https://en.wikisource.org/wiki/Index:Scientific_Papers_of_Josiah_Willard_Gibbs.djvu) typed both
+volumes and proofread almost every page. This edition is built on their work; the last page of the PDF names them.
 
-## Checks
+The rest was done by AI:
 
-On 27 October 2026 Claude Opus 5.5 (Anthropic) at effort max compared printed pages 20, 45 and 130 with the scan. Pages 20 and 130
-agree with the print. On page 45 a prime was missing ("L′ and V" for "L′ and V′") and two terms that the print sets
-in italics were roman; these are corrected. The other pages have not had a second check. Expect occasional
-differences in symbols, primes and italics.
+- Claude Opus 5.6 (Anthropic) at effort max turned the typed text into LaTeX and put right some 660 slips of typing on the way.
+- Claude Sonnet 5.6 (Anthropic) at effort medium read every page of both volumes beside the image of the printed page. This led
+  to more than 1,300 more corrections, most of them in formulas and tables. Claude Opus 5.6 at effort max entered them and
+  looked at the print wherever the case was not plain.
+- To test the reading, errors had been planted in the text beforehand; more than 99 in a hundred of them were found. When
+  48 pages taken at random were read again after the corrections, only trifles of type came to light, and these are corrected
+  too.
+- Claude Opus 5.6 at effort max also read the displayed formulas for their sense, and calculated the tables of vapor-densities
+  (Volume I) and the example of an orbit (Volume II) again from Gibbs's formulas, as a check on their figures.
 
-## Status
+The corrections to the typed text are listed in [data/corrections.tsv](data/corrections.tsv). The tables of numbers were set anew
+from the print; their figures are not in the list.
 
-A partial edition of Volume I, printed pages 1–134. Errors may remain; corrections are welcome through the
-[issues page](https://github.com/KokunoYumeto/gibbs-scientific-papers/issues).
+Corrections are welcome through the [issues page](https://github.com/KokunoYumeto/gibbs-scientific-papers/issues).
 
-## Source
+## Files
 
-The transcription follows the Internet Archive scan of the Gerstein Library (University of Toronto) copy,
-[scientificpapers01gibbuoft](https://archive.org/details/scientificpapers01gibbuoft).
+| | |
+| --- | --- |
+| [pdf/](pdf/) | the book |
+| [tex/](tex/) | the LaTeX source: `main.tex` with the two volumes in `volume1.tex` and `volume2.tex`, and the figures. Run `pdflatex main.tex` three times. |
+| [data/misprints.tsv](data/misprints.tsv) | the misprints of the edition of 1906: volume, page, place, what is printed, what it should be |
+| [data/corrections.tsv](data/corrections.tsv) | the corrections to the text typed at Wikisource: volume, page of the print, step, typed text, text of this edition. The steps are the conversion (quoted in the markup of Wikisource) and the reading (quoted in LaTeX); ⏎ is a new line. |
 
-## Building
+This book replaces an earlier partial edition (Volume I, pp. 1–134), which stays in the [history of this repository](https://github.com/KokunoYumeto/gibbs-scientific-papers/tree/336c3e046856fcaeb42259c8570fc2d0a68b6fc8).
 
-Run `pdflatex` twice on each file in `tex/`.
+## Sources
+
+Page images of the Internet Archive, from the University of Toronto:
+[Volume I](https://archive.org/details/scientificpapers01gibbuoft), [Volume II](https://archive.org/details/scientificpapers02gibbuoft).
+Typed text: Wikisource, [Volume I](https://en.wikisource.org/wiki/Index:Scientific_Papers_of_Josiah_Willard_Gibbs.djvu) and
+[Volume II](https://en.wikisource.org/wiki/Index:Scientific_Papers_of_Josiah_Willard_Gibbs_-_Volume_2.djvu).
 
 ## Rights
 
-Gibbs's text is in the public domain. The transcription and typesetting are dedicated to the public domain under
-[CC0 1.0](LICENSE).
+Gibbs's papers are in the public domain. The text typed at Wikisource is under the licence
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and this edition, which is built on it, is published under the
+[same licence](LICENSE). The style file (`tex/style.tex`), the notation list and the list of misprints are dedicated to the
+public domain under [CC0 1.0](LICENSE-CC0).
 
 ---
 
