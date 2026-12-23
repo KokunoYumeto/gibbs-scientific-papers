@@ -35,7 +35,7 @@ volume	page	place	printed	should be
 2	7	quotation from Bertrand	l'example; troisème	l'exemple; troisième
 2	12	sum of the differentials	$Y(\ddot y+\ddot y')$	$Y'(\ddot y+\ddot y')$
 2	14	(26)	$\geqq 0$	$\leqq 0$, as in (12)
-2	79	No. 174, $\cos\Phi$ and $\sin\Phi$	$e^{\Xi\Phi}$, $e^{-\Xi\Phi}$	$e^{\Xi.\Phi}$, $e^{-\Xi.\Phi}$
+2	79	No. 174	$\Xi\sin\Phi$, $e^{\Xi\Phi}$, $e^{-\Xi\Phi}$, $-\frac12\Xi\{\ldots\}$	$\Xi.\sin\Phi$, $e^{\Xi.\Phi}$, $e^{-\Xi.\Phi}$, $-\frac12\Xi.\{\ldots\}$, with the point of the direct product
 2	81	No. 180, $\log\Phi$, last term	$cb^{-1}\beta\gamma$	$cb^{-1}\beta\gamma'$
 2	81	No. 181, $\cos\Phi$, $\sin\Phi$ and $\log\Phi$	$\{\alpha\beta'+\beta\alpha'\}$	$\{\alpha\beta'+\beta\gamma'\}$
 2	120	$\mathfrak{R}_3$, last term	$-\,\tau_1^4\mathfrak{E}$	$+\,\tau_1^4\mathfrak{E}$

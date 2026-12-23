@@ -378,7 +378,7 @@ This kind of product may be called the scalar product of the three vectors. Ther
 
 \Num{g2-3-n25}{25}{N}$i . j \times k = j . k \times i = k . i \times j = 1.$\quad{}$i . k \times j = k . j \times i = j . i \times k = -1.$
 
-From these equations, which follow immediately from those of No.~\Go{g2-3-n17}{17}, the propositions of the last section might have been derived, viz., by substituting for $\alpha$, $\beta$, and $\gamma$, respectively, expressions of the form $xi + yj + zk$, $x'i + y'j + z'k$, and $x''i + y''j + z''k$.\footnote{The student who is familiar with the nature of determinants will not fail to observe that the triple product $\alpha . \beta \times \gamma$ is the determinant formed by the nine rectangular components of $\alpha$, $\beta$, and $\gamma$, nor that the rectangular components of $\alpha \times \beta$ are determinants of the second order formed from the components of $\alpha$ and $\beta$. (See the last equation of No.~\Go{g2-3-n21}{21}.)} Such a method, which may be called \textit{expansion in terms of} $i$, $j$, and $k$, will on many occasions afford very simple, although perhaps lengthy, demonstrations.
+\noindent From these equations, which follow immediately from those of No.~\Go{g2-3-n17}{17}, the propositions of the last section might have been derived, viz., by substituting for $\alpha$, $\beta$, and $\gamma$, respectively, expressions of the form $xi + yj + zk$, $x'i + y'j + z'k$, and $x''i + y''j + z''k$.\footnote{The student who is familiar with the nature of determinants will not fail to observe that the triple product $\alpha . \beta \times \gamma$ is the determinant formed by the nine rectangular components of $\alpha$, $\beta$, and $\gamma$, nor that the rectangular components of $\alpha \times \beta$ are determinants of the second order formed from the components of $\alpha$ and $\beta$. (See the last equation of No.~\Go{g2-3-n21}{21}.)} Such a method, which may be called \textit{expansion in terms of} $i$, $j$, and $k$, will on many occasions afford very simple, although perhaps lengthy, demonstrations.
 
 \Num{g2-3-n26}{26}{N}\textit{Triple products containing only two different letters.}---The significance and the relations of $(\alpha . \alpha) \beta$, $(\alpha . \beta)\alpha$, and $\alpha \times [\alpha \times \beta]$ will be most evident, if we consider $\beta$ as made up of two components, $\beta '$ and $\beta ''$, respectively parallel and perpendicular to $\alpha$. Then
 \[\begin{array}{@{}LRL@{}} & \beta & = \beta ' + \beta '', \\\noalign{\vskip 2pt} & (\alpha . \beta)\alpha & = (\alpha . \beta ')\alpha = (\alpha . \alpha)\beta ', \\\noalign{\vskip 2pt} & \alpha \times [\alpha \times \beta] & = \alpha \times [\alpha \times \beta ''] = - (\alpha . \alpha) \beta ''. \\\noalign{\vskip 2pt} \quad \text{Hence,} & \alpha \times [\alpha \times \beta] & = (\alpha . \beta)\alpha - (\alpha . \alpha) \beta .\end{array}\]
@@ -419,6 +419,7 @@ By substitution of these values, we obtain the identical equation,
 \[(\alpha . \beta \times \gamma) \rho = (\rho . \beta \times \gamma)\alpha + (\rho . \gamma \times \alpha)\beta + (\rho . \alpha \times \beta)\gamma. \tag*{\EqT{g2-e-3-n37-4}(4)}\]
 (Compare No.~\Go{g2-3-n31}{31}.) If we wish the four vectors to appear symmetrically in the equation we may write
 \[(\alpha . \beta \times \gamma)\rho - (\beta . \gamma \times \rho)\alpha + (\gamma . \rho \times \alpha)\beta - (\rho . \alpha \times \beta)\gamma = 0. \tag*{\EqT{g2-e-3-n37-5}(5)}\]
+
 If we wish to express $\rho$ as a sum of vectors having directions perpendicular to the planes of $\alpha$ and $\beta,$ of $\beta$ and $\gamma$, and of $\gamma$ and $\alpha$, we may write
 \[\rho = e\beta \times \gamma + f\gamma \times \alpha + g\alpha \times \beta. \tag*{\EqT{g2-e-3-n37-6}(6)}\]
 To obtain the values of $e$, $f$, $g$, we multiply \textit{directly} by $\alpha$, by $\beta$, and by $\gamma$. This gives
@@ -451,7 +452,9 @@ These nine equations may be regarded as defining the relations between $\alpha$,
 \[\alpha \times \alpha ' + \beta \times \beta ' + \gamma \times \gamma ' = 0. \tag*{\EqT{g2-e-3-n38-7}(7)}\]
 (See No.~\Go{g2-3-n29}{29}.)
 
-A system of three mutually perpendicular unit vectors is reciprocal to itself, and only such a system. The identical equation
+A system of three mutually perpendicular unit vectors is reciprocal to itself, and only such a system.
+
+The identical equation
 \[\rho = (\rho . i)i + (\rho . j)j + (\rho . k)k \tag*{\EqT{g2-e-3-n38-8}(8)}\]
 may be regarded as a particular case of equation (\Go{g2-e-3-n38-2}{2}).
 
@@ -613,12 +616,10 @@ In other words,---The line-integral of the derivative of any (continuous and sin
 
 If $d\sigma$ represents an element of any surface, and $d\rho$ an element of the bounding line,
 \[\iint \nabla \times \omega . d\sigma = \int \omega . d\rho.\]
-
 In other words,---The line-integral of any vector function of position in space for a closed line is equal to the surface-integral of the curl of that function for any surface bounded by the line.
 
 To prove this principle, we will consider the variation of the line-integral which is due to a variation in the closed line for which the integral is taken. We have, in the first place,
 \[\begin{array}{@{}LRL@{}} & \delta \int \omega . d\rho = & \int \delta \omega . d\rho + \int \omega . \delta d\rho. \\\noalign{\vskip 6pt} \quad \text{But} & \omega . \delta \, d\rho = & d(\omega . \delta \rho) - d\omega . \delta \rho.\end{array}\]
-
 Therefore, since $\int d(\omega . \delta \rho) = 0$ for a closed line,
 \[\delta \int \omega . d\rho = \int \delta \omega . d\rho - \int d\omega . \delta \rho.\]
 \PgD{g2-34}{34}\[\begin{array}{@{}LRLL@{}}\quad \text{Now} & \delta\omega = & \textstyle \sum \displaystyle \left[ \frac{d\omega}{dx}\delta x \right] = & \textstyle \sum \displaystyle \left[ \frac{d\omega}{dx} (i . \delta \rho) \right], \\\noalign{\vskip 6pt} \quad \text{and} & d\omega = & \textstyle \sum \displaystyle \left[ \frac{d\omega}{dx}dx \right] = & \textstyle \sum \displaystyle \left[ \frac{d\omega}{dx} (i . d\rho) \right],\end{array}\]
@@ -796,6 +797,7 @@ and in any finite part of that space, or in any finite surface in or bounding it
 \[\tau = \omega,\]
 then throughout the whole space
 \[\tau = \omega.\]
+
 For, since $\nabla \times (\tau - \omega) = 0,$ we may set $\nabla u = \tau - \omega,$ making the space acyclic (if necessary) by diaphragms. Then in the whole space $u$ is single-valued and $\nabla . \nabla u = 0,$ and in a part of the space, or in a surface in or bounding it, $\nabla u = 0.$ Hence throughout the space $\nabla u = \tau - \omega = 0.$
 
 \Num{g2-3-n87}{87}{N}If throughout an aperiphractic\footnote{If a space encloses within itself another space, it is called \textit{periphractic}, otherwise \textit{aperiphractic}.} space contained within finite boundaries but not necessarily continuous
@@ -811,6 +813,7 @@ It is evidently sufficient to prove this proposition for a continuous space. Set
 \[\nabla \times \tau = \nabla \times \omega\quad\text{and}\quad \nabla . \tau = \nabla . \omega,\]
 and in all the bounding surfaces the normal components of $\tau$ and $\omega$ are equal, then throughout the whole space
 \[\tau = \omega.\]
+
 Setting $\nabla u = \tau - \omega,$ we have $\nabla . \nabla u = 0$ throughout the space, and the normal component of $\nabla u$ at the boundary equal to zero. Hence throughout the whole space $\nabla u = \tau - \omega = 0.$
 
 \Num{g2-3-n89}{89}{N}If throughout a certain space (which need not be continuous, and which may extend to infinity)
@@ -891,6 +894,7 @@ Yet a certain restriction is to be observed. When the operation of taking the (i
 where $r$ stands for $[\rho ' - \rho]_{0}.$ But
 \[\nabla \frac{1}{r} = \frac{\rho ' - \rho}{r^3},\]
 \begin{flalign*}&\text{whence}&& \nabla \text{Pot } u = \text{New } u. &&\end{flalign*}
+
 Moreover, $\text{New } u$ will in general have a definite value, if $\text{Pot } u$ has.
 
 \Num{g2-3-n95}{95}{N}In like manner, whenever $\text{Pot } \omega$ has a definite value,
@@ -898,6 +902,7 @@ Moreover, $\text{New } u$ will in general have a definite value, if $\text{Pot }
 
 Substituting the value of $\nabla \frac{1}{r}$ given above we have
 \[\nabla \times \text{Pot } \omega = \text{Lap } \omega.\]
+
 $\text{Lap } \omega$ will have a definite value in general whenever $\text{Pot } \omega$ has.
 
 \Num{g2-3-n96}{96}{N}Hence, with the aid of No.~\Go{g2-3-n93}{93}, we obtain
@@ -953,8 +958,10 @@ With respect to the solenoidal function $\omega_{1}$, $\frac{1}{4\pi} \text{Pot 
 
 With respect to the irrotational function $\omega_{2}$, $\frac{1}{4\pi} \text{Pot }$ and $- \nabla \nabla .$ are inverse operators; i.e.,
 \[- \frac{1}{4\pi} \text{Pot } \nabla \nabla . \omega_{2} = - \nabla \frac{1}{4\pi} \text{Pot } \nabla . \omega_{2} = - \nabla \nabla . \frac{1}{4\pi} \text{Pot } \omega_{2} = \omega_{2}.\]
+
 With respect to any scalar or vector function having in general a definite potential $\frac{1}{4\pi} \text{Pot}$ and $- \nabla . \nabla$ are inverse operators; i.e.,
 \[\begin{aligned} - \frac{1}{4\pi} \text{Pot } \nabla . \nabla u & = - \nabla . \frac{1}{4\pi} \text{Pot } \nabla u = - \nabla . \nabla \frac{1}{4\pi} \text{Pot } u = u, \\ - \frac{1}{4\pi} \text{Pot } \nabla . \nabla [\omega_{1} + \omega_{2}] & = - \nabla . \nabla \frac{1}{4\pi} \text{Pot } [\omega_{1} + \omega_{2}] = \omega_{1} + \omega_{2}.\end{aligned}\]
+
 With respect to the solenoidal function $\omega_{1}$, $-\nabla . \nabla$ and $\nabla \times \nabla \times$ are equivalent; with respect to the irrotational function $\omega_{2}$ $\nabla . \nabla$ and $\nabla \nabla .$ are equivalent; i.e.,
 \[- \nabla . \nabla \omega_{1} = \nabla \times \nabla \times \omega_{1},\quad \nabla . \nabla \omega_{2} = \nabla \nabla . \omega_{2}.\]
 
@@ -1529,6 +1536,7 @@ We may therefore set
 \[\beta_{2} + \beta = 2n\beta_{1}.\]
 Multiplying by $p^{-1}\Phi,$ and by $p\Phi^{-1},$
 \[\begin{array}{@{}RLLLL@{}}\beta_{3} + \beta_{1} & = 2n\beta_{2},\quad & \beta_{4} + \beta_{2} & = 2n\beta_{3},\quad & \text{etc.,} \\\noalign{\vskip 2pt} \beta_{1} + \beta_{-1} & = 2n\beta, & \beta + \beta_{-2} & = 2n\beta_{-1}, & \text{etc.}\end{array}\]
+
 Now, if $n > 1,$ and we lay off from a common origin the vectors
 \[\beta, \beta_{1}, \beta_{2},\ \quad \text{etc.,}\ \beta_{-1}, \beta_{-2},\ \quad \text{etc.,}\]
 the broken line joining the termini of these vectors will be convex toward the origin. All these vectors must therefore lie between two limiting lines, which may be drawn from the origin, and which may be described as having the directions of $\beta_{\infty}$ and $\beta_{-\infty}.$\footnote{The termini of the vectors will in fact lie on a hyperbola.} A vector having either of these directions is unaffected in direction by multiplication by $\Phi.$ In this case, therefore, $\Phi$ is a tonic. If $n < -1$ we may obtain the same result by considering the vectors
@@ -1634,6 +1642,7 @@ Or, if
 in accordance with the definition of No.~\Go{g2-3-n70}{70}. We may also write $\nabla . \nabla \Phi$ for
 \[\frac{d^2\Phi}{dx^2} + \frac{d^2\Phi}{dy^2} + \frac{d^2\Phi}{dz^2},\]
 although in this case we cannot regard $\nabla . \nabla$ as representing two successive operations until we have defined $\nabla \Phi.$\footnote{See footnote to No.~\Go{g2-3-n160}{160}.}
+
 That $\nabla . \nabla \Phi = \nabla \nabla . \Phi - \nabla \times \nabla \times \Phi$ will be evident if we suppose $\Phi$ to be expressed in the form $\alpha i + \beta j + \gamma k.$ (See No.~\Go{g2-3-n71}{71}.)
 
 \Num{g2-3-n163}{163}{N}We have already seen that
@@ -1884,6 +1893,7 @@ Hence, the product of the conjugates of any number of bivectors and biscalars is
 
 The products of a vector and its conjugate are as follows:
 \[\begin{array}{@{}RL@{}}[ \mu + \iota \nu ] . [ \mu - \iota \nu ] & = \mu . \mu + \nu . \nu \\\noalign{\vskip 2pt} [ \mu + \iota \nu ] \times [ \mu - \iota \nu ] & = 2 \iota \nu \times \mu \\\noalign{\vskip 2pt} [ \mu + \iota \nu ] [ \mu - \iota \nu ] & = \{ \mu \mu + \nu \nu \} + \iota \{ \nu \mu - \mu \nu \}.\end{array}\]
+
 Hence, if $\mu$ and $\iota \nu$ represent the real and imaginary parts of a bivector, the values of
 \[\mu . \mu + \nu . \nu,\quad \mu \times \nu,\quad \mu \mu + \nu \nu,\quad \nu \mu - \mu \nu,\]
 are not affected by multiplying the bivector by a biscalar of the form $a + \iota b,$ in which $a^2 + b^2 = 1,$ say a \textit{cyclic scalar}. Thus, if we set
@@ -2312,7 +2322,7 @@ The following very simple considerations afford a vector equation, not very comp
 having five vector constants. The actual motion rigorously satisfies six conditions, viz., if we write $\tau_{3}$ for the interval of time between the
 \Pg{g2-120}{120}first and second positions, and $\tau_{1}$ for that between the second and third, and set $t = 0$ for the second position,
 
-for $t = -\tau_{3},$
+\noindent for $t = -\tau_{3},$
 \[\mathfrak{R} = \mathfrak{R}_{1},\quad \frac{d^2 \mathfrak{R}}{dt^2} = -\frac{\mathfrak{R}_{1}}{r_{1}^3};\]
 for $t = 0,$
 \[\mathfrak{R} = \mathfrak{R}_{2},\quad \frac{d^2 \mathfrak{R}}{dt^2} = -\frac{\mathfrak{R}_{2}}{r_{2}^3};\]
@@ -2404,6 +2414,7 @@ whence
 \[\frac{1}{z} = \frac{1}{\rho_{2}} - \frac{(\mathfrak{S}' \mathfrak{S}'' \mathfrak{S}''')}{(\mathfrak{S} \mathfrak{S}''' \mathfrak{S}')}.\]
 Now $- \frac{(\mathfrak{S} \mathfrak{S}''' \mathfrak{S}')}{(\mathfrak{S}' \mathfrak{S}'' \mathfrak{S}''')}$ is the value of $\Delta q_{2},$ which we obtain if we neglect the quadratic term in equation (\Go{g2-e-5-24}{24}). If we call this value $[\Delta q_{2}],$ we have for the more exact value\footnote{In the case mentioned in the preceding footnote, from $[\Delta q_{2}] = -.079$ and $\rho_{2} = .25,$ we get $\Delta q_{2} = -.1155,$ which is sensibly the same value as that obtained by calculating the quadratic term.}
 \[\Delta q_{2} = \frac{[\Delta q_{2}]}{1 + \frac{[\Delta q_{2}]}{\rho_{2}}}. \tag*{\EqT{g2-e-5-26}(26)}\]
+
 The quantities $\Delta q_{1}$ and $\Delta q_{3}$ might be calculated by the equations
 \[\left.\begin{array}{@{}LLL@{}}-(\mathfrak{S} \mathfrak{S}'' \mathfrak{S}''') = & (\mathfrak{S}' \mathfrak{S}'' \mathfrak{S}''') \Delta q_{1} + & \tfrac{6}{10} (\mathfrak{T}'' \mathfrak{S}'' \mathfrak{S}''')\Delta q_{2}^2 \\\noalign{\vskip 6pt} -(\mathfrak{S} \mathfrak{S}' \mathfrak{S}'') = & (\mathfrak{S}' \mathfrak{S}'' \mathfrak{S}''') \Delta q_{3} + & \tfrac{6}{10} (\mathfrak{T}'' \mathfrak{S}' \mathfrak{S}'')\Delta q_{2}^2\end{array}\right\} \tag*{\EqT{g2-e-5-27}(27)}\]
 \Pg{g2-125}{125}But a little examination will show that the coefficients of $\Delta q_{2}{}^{2}$ in these equations will not generally have very different values from the coefficient of the same quantity in equation (\Go{g2-e-5-24}{24}). We may therefore write with sufficient accuracy
@@ -2442,6 +2453,7 @@ As soon, therefore, as the solution of our fundamental equation has given a suff
 
 The semi-parameter corresponding to these values of the heliocentric distances and angles is given by the equation
 \[p = \frac{n_{1}r_{1} - n_{2}r_{2} + n_{3}r_{3}}{n_{1} - n_{2} + n_{3}}. \tag*{\EqT{g2-e-5-35}(35)}\]
+
 The expression $n_{1} - n_{2} + n_{3},$ which occurs in the value of the semi-parameter, and
 the expression $n_{1}r_{1} - n_{2}r_{2} + n_{3}r_{3},$ or $s_{1} - s_{2} + s_{3},$ which occurs both in the value of the semi-parameter and in the formulæ for determining the heliocentric angles, represent small quantities of the second order (if we call the heliocentric angles small quantities of the first order), and cannot be very accurately determined from approximate numerical values of their separate terms. The first of these quantities may, however, be determined accurately by the formula
 \[n_{1} - n_{2} + n_{3} = \frac{A_{1}B_{1}}{r_{1}^3} + \frac{B_{2}}{r_{2}^3} + \frac{A_{3}B_{3}}{r_{3}^3}. \tag*{\EqT{g2-e-5-36}(36)}\]
@@ -2675,7 +2687,7 @@ $B_3$ &  & 9.5623916 \\
 \hline
 \end{tabular}}
 
-Control:
+\noindent Control:
 \[\begin{aligned} A_{1}B_{1} + B_{2} & + A_{3}B_{3} & = 2.4959086\\ & \tfrac{1}{2}\tau_{1} \tau_{3} & = 2.4959081 \end{aligned}\]
 
 \SubH{II.}
@@ -3532,6 +3544,7 @@ where the direction of the coordinate axes is immaterial, provided that they are
 In a nodal plane, $\text{Pot }\dot{\xi} = 0,$ since $\dot{\xi}$ has equal positive and negative values in elements of volume symmetrically distributed with respect
 \Pg{g2-187}{187}to any point in such a plane. In a wave-crest (or plane in which $\dot{\xi}$ has a maximum value), $\text{Pot }\dot{\xi}$ will also have a maximum value, which we may call $\text{K}.$ For intermediate points we may determine its value from the consideration that the total disturbance may be resolved into two systems of waves, one having a wave-crest, and the other a nodal plane passing through the point for which the potential is sought. The maximum amplitudes of these component systems will be to the maximum amplitude of the original system as $\cos 2 \pi \frac{u}{l}$ and $\sin 2 \pi \frac{u}{l}$ to unity. But the second of the component systems will contribute nothing to the value of the potential. We thus obtain
 \[\begin{aligned} \text{Pot }\dot{\xi} & = \text{K}\cos 2\pi \frac{u}{l}, \\ \frac{d^2 \text{Pot }\dot{\xi}}{du^2} & = -\frac{4\pi^2}{l^2} \text{K}\cos 2\pi \frac{u}{l} = -\frac{4\pi^2}{l^2} \text{Pot }\dot{\xi}.\end{aligned}\]
+
 Comparing this with equation (\Go{g2-e-11-6}{6}), we have
 \[\begin{aligned} -\frac{4\pi^2}{l^2} \text{ Pot } \dot{\xi} & = -4\pi \dot{\xi},\\ \text{Pot }\dot{\xi} & = \frac{l^2}{\pi}\dot{\xi}. \end{aligned} \tag*{\EqT{g2-e-11-7}(7)}\]
 Hence, and by equations (\Go{g2-e-11-4}{4}),
@@ -3886,6 +3899,7 @@ Electrical quantities will be treated as measured in electromagnetic units.
 
 Whatever may be the quantities considered, such averages will be represented by the notation
 \[[\,\,\,\,]_{\text{Ave}}.\]
+
 \Pg{g2-213}{213}If, then, $\xi$, $\eta$, $\zeta$ denote the components of the actual displacement at the point considered,
 \[[\xi]_{\text{Ave}},\quad [\eta]_{\text{Ave}},\quad [\zeta]_{\text{Ave}}\]
 will represent the average values of these components in the small sphere about that point. These average values we shall treat as functions of the coordinates of the center of the sphere and of the time, and may call them, for brevity, the \textit{average values} of $\xi$, $\eta$, $\zeta.$ But however they may be designated, it is essential to remember that it is a space-average for a certain very small space, and never a time-average, that is intended.
@@ -4048,7 +4062,6 @@ The equation of energies for the elastic theory is therefore
 \[\text{A}_{\text{D}}\frac{h^2}{p^2} =  \text{B}_{\text{ND}} \frac{h^2}{l^2} + b_{\text{D}}h^2, \tag*{\EqT{g2-e-14-5}(5)}\]
 which gives
 \[\text{V}^2 = \frac{l^2}{p^2} = \frac{\text{B}_{\text{ND}}}{\text{A}_{\text{D}} - b_{\text{D}}p^2}. \tag*{\EqT{g2-e-14-6}(6)}\]
-
 The equation of energies for the electrical theory is
 \[\text{F}l^2 \frac{h^2}{p^2} + f_{\text{D}}\frac{h^2}{p^2} = \text{G}_{\text{D}}h^2, \tag*{\EqT{g2-e-14-7}(7)}\]
 which gives
@@ -4450,7 +4463,9 @@ This expresses that heat tends to increase the disgregation, and that the intens
 Such in brief and in part were the views advanced by Clausius in 1862, in his memoir, ``Ueber die Anwendung des Satzes von der Aequivalenz der Verwandlungen auf die innere Arbeit.''\footnote{\textit{Pogg. Ann.}, vol.~cxvi, p.~73. See also vol.~cxxvii, p.~477 (1866).} Although they were advanced rather as a hypothesis than as anything for which he could give a formal proof, he seems to have little doubt of their correctness, and his confidence seems to have increased with the course of time.
 
 The substantial correctness of these views cannot now be called in question. The researches especially of Maxwell and Boltzmann have shown that the molecular \textit{vis viva} is proportional to the absolute temperature, and Boltzmann has even been able to determine the precise nature of the functions which Clausius called entropy and disgregation.\footnote{\textit{Sitzungsberichte Wien. Akad.}, vol.~lxiii, p.~728 (1871).} But the anticipation, to a certain extent, at so early a period in the history of the subject, of the ultimate form which the theory was to take, shows a remarkable insight, which is by no means to be lightly esteemed on account of the acknowledged want of a rigorous demonstration. The propositions, indeed, as relating to quantities which escape direct measurement, belong to molecular science, and seem to require for their complete and satisfactory demonstration a considerable development of that science. This
-\Pg{g2-265}{265}development naturally commenced with the simplest case involving the characteristic problems of the subject,---the case, namely, of gases. The origin of the kinetic theory of gases is lost in remote antiquity, and its completion the most sanguine cannot hope to see. But a single generation has seen it advance from the stage of vague surmises to an extensive and well established body of doctrine. This is mainly the work of three men, Clausius, Maxwell, and Boltzmann, of whom Clausius was the earliest in the field, and has been called by Maxwell the principal founder of the science.\footnote{\textit{Nature,} vol.~xvii, p.~278.} We may regard his paper (1857), ``Ueber die Art der Bewegung, welche wir Wärme nennen,''\footnote{\textit{Pogg. Ann.}, vol.~c, p.~353 (1857).} as marking his definite entrance into this field, although many points were incidentally discussed in earlier papers.
+\Pg{g2-265}{265}development naturally commenced with the simplest case involving the characteristic problems of the subject,---the case, namely, of gases.
+
+The origin of the kinetic theory of gases is lost in remote antiquity, and its completion the most sanguine cannot hope to see. But a single generation has seen it advance from the stage of vague surmises to an extensive and well established body of doctrine. This is mainly the work of three men, Clausius, Maxwell, and Boltzmann, of whom Clausius was the earliest in the field, and has been called by Maxwell the principal founder of the science.\footnote{\textit{Nature,} vol.~xvii, p.~278.} We may regard his paper (1857), ``Ueber die Art der Bewegung, welche wir Wärme nennen,''\footnote{\textit{Pogg. Ann.}, vol.~c, p.~353 (1857).} as marking his definite entrance into this field, although many points were incidentally discussed in earlier papers.
 
 This was soon followed by his papers, ``Ueber die mittlere Länge der Wege, welche bei der Molecularbewegung gasförmiger Körper von den einzelnen Molecülen zurückgelegt werden,''\footnote{\textit{Ibid.}, vol.~cv, p.~239 (1858). See also \textit{Wied. Ann.}, vol.~x, p.~92.} and ``Ueber die Wärmeleitung gasförmiger Körper.''\footnote{\textit{Ibid.}, vol.~cxv, p.~1 (1862).}
 
