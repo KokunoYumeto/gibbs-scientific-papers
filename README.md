@@ -2,6 +2,8 @@
 
 Both volumes of the collected papers (London: Longmans, Green, and Co., 1906) in one linked book, set in LaTeX.
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Gibbs_Scientific_Papers_1906.epub) (EPUB, 2.6 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Gibbs_Scientific_Papers_1906_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 **[Read the book: PDF, 570 pages](pdf/Gibbs_Scientific_Papers_1906.pdf)**
 
 ## What is in it
